@@ -1,0 +1,1 @@
+# marketplace — Track 3 deliverables: Google Cloud Marketplace listing metadata, the $0.01/verified-view metered pricing-model doc, integration/onboarding docs, Gemini-Enterprise-compatibility notes, support/SLA stub. Not yet written.
